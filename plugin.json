@@ -1,0 +1,14 @@
+{
+  "id": "usbDetect",
+  "name": "USB Drive Detector",
+  "description": "Automatically detects connected USB drives and shows storage information",
+  "version": "1.0.0",
+  "author": "User",
+  "icon": "usb",
+  "type": "widget",
+  "firstParty": true,
+  "component": "./UsbDetect.qml",
+  "settings": "./UsbDetectSettings.qml",
+  "capabilities": ["dankbar-widget"],
+  "permissions": ["settings_read", "settings_write", "process_read"]
+}
