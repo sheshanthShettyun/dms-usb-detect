@@ -3,7 +3,7 @@
   "name": "USB Drive Detector",
   "description": "Automatically detects connected USB drives and shows storage information",
   "version": "1.0.0",
-  "author": "User",
+  "author": "sheshanthShettyun",
   "icon": "usb",
   "type": "widget",
   "firstParty": true,
